@@ -1,3 +1,23 @@
+# NOTAS
+https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+The background color is `#ffffff` for light mode and `#000000` for dark mode.
+
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
+> [!TIP]
+> Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]
+> Key information users need to know to achieve their goal.
+
+> [!WARNING]
+> Urgent info that needs immediate user attention to avoid problems.
+
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
+
+
 # wikipedia
 Backup de wikipedia en inglés https://en.wikipedia.org/wiki/User:Jes%C3%BAs_Alba_Svitil, 15/11/25
 
